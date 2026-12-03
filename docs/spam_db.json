@@ -186535,6 +186535,11 @@
     "category": "spam"
   },
   {
+    "number": "+4915255695303",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4915256039124",
     "report_count": 1,
     "category": "scam"
@@ -210420,6 +210425,11 @@
     "category": "scam"
   },
   {
+    "number": "+4922165085562",
+    "report_count": 1,
+    "category": "scam"
+  },
+  {
     "number": "+4922186943037",
     "report_count": 1,
     "category": "other"
@@ -210881,6 +210891,11 @@
   },
   {
     "number": "+493016637645",
+    "report_count": 1,
+    "category": "scam"
+  },
+  {
+    "number": "+493016637710",
     "report_count": 1,
     "category": "scam"
   },
@@ -212375,6 +212390,11 @@
     "category": "other"
   },
   {
+    "number": "+493075937767",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+493075938583",
     "report_count": 1,
     "category": "other"
@@ -212728,6 +212748,11 @@
     "number": "+4933188519934",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+4933214059910",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4933283546700",
@@ -214060,6 +214085,16 @@
     "category": "scam"
   },
   {
+    "number": "+496912004017",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+496912004096",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+496920085295",
     "report_count": 1,
     "category": "other"
@@ -214103,6 +214138,11 @@
     "number": "+496924755610",
     "report_count": 1,
     "category": "other"
+  },
+  {
+    "number": "+496950608753",
+    "report_count": 1,
+    "category": "scam"
   },
   {
     "number": "+496950951154",
@@ -215010,6 +215050,11 @@
     "category": "spam"
   },
   {
+    "number": "+496994423664",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4970222423196",
     "report_count": 1,
     "category": "scam"
@@ -215488,6 +215533,11 @@
     "number": "+498962083108",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+498962083894",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+498962084060",
