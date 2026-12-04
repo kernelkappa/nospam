@@ -2445,6 +2445,11 @@
     "category": "other"
   },
   {
+    "number": "+13055056148",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+13055952911",
     "report_count": 6,
     "category": "other"
@@ -3257,7 +3262,7 @@
   {
     "number": "+13252002769",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+13253061180",
@@ -4465,6 +4470,11 @@
     "category": "other"
   },
   {
+    "number": "+14243351462",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+14245007143",
     "report_count": 7,
     "category": "other"
@@ -5598,6 +5608,11 @@
     "number": "+15572040016",
     "report_count": 5,
     "category": "telemarketing"
+  },
+  {
+    "number": "+15572427875",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+15594426311",
@@ -9862,7 +9877,12 @@
   {
     "number": "+18295923314",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+18299239784",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+18302445637",
@@ -12630,6 +12650,11 @@
     "category": "robocall"
   },
   {
+    "number": "+18492690822",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+18497100000",
     "report_count": 1,
     "category": "scam"
@@ -12677,6 +12702,11 @@
   {
     "number": "+18506548810",
     "report_count": 15,
+    "category": "other"
+  },
+  {
+    "number": "+18509612836",
+    "report_count": 1,
     "category": "other"
   },
   {
@@ -20437,7 +20467,7 @@
   {
     "number": "+19102297545",
     "report_count": 3,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+19103025009",
@@ -20642,6 +20672,11 @@
   {
     "number": "+19166196813",
     "report_count": 5,
+    "category": "other"
+  },
+  {
+    "number": "+19166297365",
+    "report_count": 1,
     "category": "other"
   },
   {
@@ -21828,6 +21863,11 @@
     "number": "+212628727055",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+212631062299",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+212631074399",
@@ -23515,6 +23555,11 @@
     "category": "scam"
   },
   {
+    "number": "+2290128808598",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+22969680032",
     "report_count": 1,
     "category": "scam"
@@ -23783,6 +23828,11 @@
     "number": "+23595023541",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+23599626803",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+23672320000",
@@ -27820,6 +27870,11 @@
     "category": "scam"
   },
   {
+    "number": "+27718363982",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+2917344212",
     "report_count": 1,
     "category": "scam"
@@ -27845,9 +27900,24 @@
     "category": "spam"
   },
   {
+    "number": "+306984454035",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+31103113450",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+31630304087",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+31687550525",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+32463005992",
@@ -27925,6 +27995,16 @@
     "category": "scam"
   },
   {
+    "number": "+33623399605",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+33639581003",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+33644681469",
     "report_count": 1,
     "category": "spam"
@@ -27945,6 +28025,21 @@
     "category": "spam"
   },
   {
+    "number": "+33664775907",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+33665118610",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+33688087563",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+33744829688",
     "report_count": 1,
     "category": "spam"
@@ -27958,6 +28053,21 @@
     "number": "+33767570647",
     "report_count": 2,
     "category": "spam"
+  },
+  {
+    "number": "+33774421016",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3377442106",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+33774657668",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+33821780963",
@@ -70983,6 +71093,11 @@
     "number": "+34683784782",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+34683785677",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+34683785916",
@@ -170435,6 +170550,11 @@
     "category": "other"
   },
   {
+    "number": "+351961199091",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+35319139250",
     "report_count": 1,
     "category": "scam"
@@ -172795,6 +172915,11 @@
     "category": "scam"
   },
   {
+    "number": "+385976070138",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+38665700170",
     "report_count": 1,
     "category": "scam"
@@ -173035,9 +173160,54 @@
     "category": "scam"
   },
   {
+    "number": "+3900690288119",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390102385408",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+390102466622",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390106206210",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390106207037",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390107680229",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390107680295",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390107680415",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+390107680424",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390107680682",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390107775375",
@@ -173050,14 +173220,49 @@
     "category": "spam"
   },
   {
+    "number": "+390109952097",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110120609",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390110121500",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390110435316",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110435324",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390110435332",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390110435343",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110660269",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110660281",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390110660333",
@@ -173087,7 +173292,7 @@
   {
     "number": "+390110841509",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390110844201",
@@ -173097,7 +173302,7 @@
   {
     "number": "+390110844331",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390110844350",
@@ -173110,9 +173315,64 @@
     "category": "spam"
   },
   {
+    "number": "+390110874476",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390110877571",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390110891078",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110899459",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390110899553",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390110899558",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390110940624",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901118380541",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901118380544",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901118380613",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+3901118380625",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901118381292",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3901118410100",
@@ -173120,9 +173380,19 @@
     "category": "spam"
   },
   {
+    "number": "+3901118837820",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
     "number": "+3901119117646",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3901119823004",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3901119836809",
@@ -173133,6 +173403,16 @@
     "number": "+3901119838647",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+3901119838669",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901119839049",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3901119881883",
@@ -173150,6 +173430,11 @@
     "category": "spam"
   },
   {
+    "number": "+390131084160",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3901411930738",
     "report_count": 1,
     "category": "scam"
@@ -173163,6 +173448,16 @@
     "number": "+3901611760686",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3901651660219",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901651660327",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390171051026",
@@ -173180,6 +173475,21 @@
     "category": "spam"
   },
   {
+    "number": "+390171392140",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390172654292",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3901831810272",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390184537342",
     "report_count": 1,
     "category": "spam"
@@ -173195,9 +173505,19 @@
     "category": "telemarketing"
   },
   {
+    "number": "+390198760234",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390199377916",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390209951075",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+3902147924212",
@@ -173215,6 +173535,11 @@
     "category": "telemarketing"
   },
   {
+    "number": "+390222470037",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3902280781044",
     "report_count": 1,
     "category": "telemarketing"
@@ -173230,12 +173555,27 @@
     "category": "other"
   },
   {
+    "number": "+390234980171",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39023509042832",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+39023513629357",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39023567449",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390237901541",
     "report_count": 1,
     "category": "other"
   },
@@ -173255,13 +173595,23 @@
     "category": "scam"
   },
   {
+    "number": "+390237927357",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390237927434",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390238244011",
     "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390239198212",
+    "report_count": 2,
     "category": "other"
   },
   {
@@ -173307,7 +173657,12 @@
   {
     "number": "+390240136213",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390240700403",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390240700510",
@@ -173330,14 +173685,34 @@
     "category": "spam"
   },
   {
+    "number": "+390240706049",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390240706144",
     "report_count": 3,
     "category": "scam"
   },
   {
+    "number": "+390240706191",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390240707510",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390240709213",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
+    "number": "+390240709521",
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+390240709777",
@@ -173347,17 +173722,17 @@
   {
     "number": "+390240709921",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390240741138",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390240741601",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390242107377",
@@ -173365,9 +173740,24 @@
     "category": "scam"
   },
   {
+    "number": "+390245070682",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390245071043",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245071110",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390245071900",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390245072144",
@@ -173390,6 +173780,16 @@
     "category": "scam"
   },
   {
+    "number": "+390245073736",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245074328",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390245074371",
     "report_count": 1,
     "category": "other"
@@ -173400,9 +173800,44 @@
     "category": "scam"
   },
   {
+    "number": "+390245074685",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390245075289",
     "report_count": 2,
     "category": "scam"
+  },
+  {
+    "number": "+390245075446",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245075492",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245076349",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245077446",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245077522",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390245077852",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390245467015",
@@ -173425,6 +173860,11 @@
     "category": "scam"
   },
   {
+    "number": "+390247924618",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390247924654",
     "report_count": 1,
     "category": "spam"
@@ -173445,6 +173885,11 @@
     "category": "scam"
   },
   {
+    "number": "+390247952343",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
     "number": "+390250029396",
     "report_count": 1,
     "category": "other"
@@ -173457,7 +173902,7 @@
   {
     "number": "+39025077717",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390256565445",
@@ -173467,7 +173912,12 @@
   {
     "number": "+3902668978",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390273103585",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390273103752",
@@ -173490,6 +173940,11 @@
     "category": "scam"
   },
   {
+    "number": "+390273103785",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390273103786",
     "report_count": 1,
     "category": "other"
@@ -173497,7 +173952,7 @@
   {
     "number": "+390273103787",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390273103788",
@@ -173512,7 +173967,7 @@
   {
     "number": "+390273103814",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390273103817",
@@ -173527,12 +173982,62 @@
   {
     "number": "+390273103834",
     "report_count": 3,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390273103839",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390273103853",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103857",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103860",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103871",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103874",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103888",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103896",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103946",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103968",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390273103989",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390279100177",
@@ -173540,9 +174045,29 @@
     "category": "other"
   },
   {
+    "number": "+390279100900",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390279100917",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390279101272",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390279101398",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390279102800",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390279250165",
@@ -173552,7 +174077,22 @@
   {
     "number": "+390279251538",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390279251810",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390279251852",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390279251858",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390280040184",
@@ -173560,14 +174100,79 @@
     "category": "scam"
   },
   {
+    "number": "+390280046114",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280046725",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280070397",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390280070823",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390280070927",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390280071542",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280071615",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280071905",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280071918",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280071961",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280072044",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280072338",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280072365",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280731614",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280731622",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390280781745",
@@ -173580,9 +174185,34 @@
     "category": "spam"
   },
   {
+    "number": "+390280782102",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+390280782324",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280782338",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280782580",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390280862373",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390280889337",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390280889687",
@@ -173593,6 +174223,11 @@
     "number": "+390280896150",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390280896337",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390280897606",
@@ -173607,7 +174242,12 @@
   {
     "number": "+390280897978",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390280898242",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390281276702",
@@ -173625,14 +174265,39 @@
     "category": "spam"
   },
   {
+    "number": "+390282197019",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390282396240",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390282396355",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390282396624",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
     "number": "+390282861558",
     "report_count": 1,
     "category": "scam"
   },
   {
+    "number": "+390282942458",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390282949024",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390283905761",
@@ -173642,7 +174307,12 @@
   {
     "number": "+390284119157",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390284545748",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390285908558",
@@ -173675,9 +174345,14 @@
     "category": "spam"
   },
   {
+    "number": "+390289737798",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390289741564",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390289950751",
@@ -173690,6 +174365,11 @@
     "category": "other"
   },
   {
+    "number": "+390289959358",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39029014430",
     "report_count": 1,
     "category": "scam"
@@ -173697,7 +174377,17 @@
   {
     "number": "+39029094239",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390292979807",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390298999429",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390299946676",
@@ -173710,9 +174400,24 @@
     "category": "spam"
   },
   {
+    "number": "+390299949859",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390302042005",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390302042035",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390302042071",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390302045638",
@@ -173742,12 +174447,12 @@
   {
     "number": "+390303891971",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390305780445",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390306801622",
@@ -173770,9 +174475,19 @@
     "category": "spam"
   },
   {
+    "number": "+390316883096",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39031691303",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390319120277",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+3903211742909",
@@ -173785,6 +174500,31 @@
     "category": "spam"
   },
   {
+    "number": "+3903311735165",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3903311735198",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3903321180452",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3903411490229",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3903421680281",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390344012459",
     "report_count": 1,
     "category": "spam"
@@ -173792,12 +174532,17 @@
   {
     "number": "+390344012713",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390344012750",
     "report_count": 1,
     "category": "telemarketing"
+  },
+  {
+    "number": "+390344012768",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390350087509",
@@ -173807,7 +174552,7 @@
   {
     "number": "+390350665195",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390350687414",
@@ -173820,6 +174565,16 @@
     "category": "spam"
   },
   {
+    "number": "+390350688967",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3903519750909",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+3903550050893",
     "report_count": 1,
     "category": "spam"
@@ -173827,7 +174582,12 @@
   {
     "number": "+39035683142",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390359980062",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3903620920102",
@@ -173838,6 +174598,11 @@
     "number": "+3903711982446",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+3903751870200",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3903761130205",
@@ -173855,7 +174620,52 @@
     "category": "spam"
   },
   {
+    "number": "+39039656549223",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398530210",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398530225",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398530269",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398530271",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398530299",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390398751087",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390399745536",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390405894576",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390409821749",
     "report_count": 1,
     "category": "other"
   },
@@ -173865,9 +174675,44 @@
     "category": "spam"
   },
   {
+    "number": "+39041420025",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390417630385",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390417630433",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390417630571",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+390417630585",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390418688842",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3904221370202",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3904221696772",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3904261955315",
@@ -173875,9 +174720,34 @@
     "category": "scam"
   },
   {
+    "number": "+3904321120429",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3904321120453",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+3904321709985",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390432677678",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390434039777",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3904341340294",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3904371850993",
@@ -173887,7 +174757,17 @@
   {
     "number": "+3904371854359",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+3904371960241",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39044012726",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3904441521572",
@@ -173902,7 +174782,22 @@
   {
     "number": "+390452455133",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390452455139",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390457910234",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390457910276",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3904611122161",
@@ -173922,7 +174817,17 @@
   {
     "number": "+3904611678692",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390464076792",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3904711240250",
+    "report_count": 1,
+    "category": "telemarketing"
   },
   {
     "number": "+3904711270153",
@@ -173933,6 +174838,11 @@
     "number": "+390481385346",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390490997301",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390492975169",
@@ -173950,9 +174860,14 @@
     "category": "spam"
   },
   {
+    "number": "+390496369001",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39049819118",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390498191249",
@@ -173960,9 +174875,34 @@
     "category": "other"
   },
   {
+    "number": "+390498191778",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390498257716",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390506770298",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390507620032",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+390509355678",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390510186600",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39051021610",
@@ -173975,6 +174915,11 @@
     "category": "spam"
   },
   {
+    "number": "+390510218159",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
     "number": "+390510670272",
     "report_count": 1,
     "category": "other"
@@ -173985,9 +174930,19 @@
     "category": "spam"
   },
   {
-    "number": "+390510827982",
+    "number": "+390510825585",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390510827982",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390510913124",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390510915109",
@@ -173995,9 +174950,24 @@
     "category": "spam"
   },
   {
+    "number": "+390510918336",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390510918384",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3905119420319",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905119420716",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3905119870130",
@@ -174015,14 +174985,44 @@
     "category": "spam"
   },
   {
+    "number": "+390519780385",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390519781987",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+3905211900901",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390521485454",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3905221441771",
     "report_count": 2,
     "category": "spam"
+  },
+  {
+    "number": "+3905221682115",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905221771041",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390522652227",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3905231923650",
@@ -174040,12 +175040,27 @@
     "category": "telemarketing"
   },
   {
+    "number": "+390523315814",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905321410243",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390536042665",
     "report_count": 1,
     "category": "telemarketing"
   },
   {
     "number": "+390536845376",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905411727350",
     "report_count": 1,
     "category": "other"
   },
@@ -174060,14 +175075,74 @@
     "category": "scam"
   },
   {
+    "number": "+3905411782168",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390543050538",
     "report_count": 1,
     "category": "other"
   },
   {
+    "number": "+39054673147",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390550320422",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390550440657",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905519660209",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905519660432",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905519660527",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905519720304",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905519720305",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+3905521771038",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+390558009440",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+39055943100",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905741380217",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3905741899439",
@@ -174078,6 +175153,16 @@
     "number": "+390575357875",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3905771180209",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3905771646482",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3905771804957",
@@ -174100,9 +175185,29 @@
     "category": "scam"
   },
   {
+    "number": "+3905861835146",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390592933839",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390592934643",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390593367074",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39059368091",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390620197179",
@@ -174125,9 +175230,19 @@
     "category": "spam"
   },
   {
+    "number": "+390640080088",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39065503175",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390655925530",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390656557258",
@@ -174140,6 +175255,16 @@
     "category": "other"
   },
   {
+    "number": "+390660104971",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390662205055",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390662270944",
     "report_count": 2,
     "category": "spam"
@@ -174147,17 +175272,17 @@
   {
     "number": "+39066228516",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390662290704",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+39066229074",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390669791804",
@@ -174175,9 +175300,14 @@
     "category": "scam"
   },
   {
+    "number": "+390672273257",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390672654201",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390673000731",
@@ -174195,9 +175325,64 @@
     "category": "spam"
   },
   {
+    "number": "+390673000835",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
+    "number": "+390673000892",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390673000905",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390673000915",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+39067300868",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390676833740",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390679200210",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390679200335",
     "report_count": 1,
     "category": "telemarketing"
+  },
+  {
+    "number": "+390679200529",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390679200685",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390679200850",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390680450315",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390680451511",
@@ -174207,7 +175392,32 @@
   {
     "number": "+390680451934",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390680452151",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390680452152",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390680454860",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390680559902",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390681153960",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390681157170",
@@ -174222,7 +175432,7 @@
   {
     "number": "+390682952559",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390682955",
@@ -174235,9 +175445,19 @@
     "category": "scam"
   },
   {
+    "number": "+390683394083",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390683846806",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+390683885092",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390684033981",
@@ -174257,15 +175477,20 @@
   {
     "number": "+390685903504",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390685903509",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390685907413",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390686358693",
     "report_count": 1,
     "category": "other"
   },
@@ -174285,9 +175510,39 @@
     "category": "scam"
   },
   {
+    "number": "+390687944463",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390687944512",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390687944712",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390688327164",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390690285249",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390691712274",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390692925248",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390694808047",
@@ -174302,12 +175557,12 @@
   {
     "number": "+390695552070",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+3906955552070",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+390698235791",
@@ -174335,9 +175590,34 @@
     "category": "scam"
   },
   {
+    "number": "+390699181973",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390699330100",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390699336498",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
+    "number": "+390699344757",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390702184715",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390707040536",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390712383942",
@@ -174375,24 +175655,74 @@
     "category": "spam"
   },
   {
+    "number": "+390714061104",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390716250112",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390717505248",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390718620267",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390718620297",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390718620304",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390718620349",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+390718620367",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390719726354",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3907211250220",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3907211640857",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3907331430276",
+    "report_count": 1,
+    "category": "telemarketing"
   },
   {
     "number": "+390742617822",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3907461540276",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390753693832",
@@ -174405,6 +175735,26 @@
     "category": "telemarketing"
   },
   {
+    "number": "+390757201689",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390757201965",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+390757202109",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390757680264",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39076113535",
     "report_count": 1,
     "category": "spam"
@@ -174412,7 +175762,27 @@
   {
     "number": "+3907611682449",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3907731260263",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390773621609",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3907751240300",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3907751240309",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390775399307",
@@ -174425,19 +175795,84 @@
     "category": "spam"
   },
   {
+    "number": "+3907841620284",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+39078532480",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390798940207",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390798940249",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+390798940285",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390808600233",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390808600387",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390808600404",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+390808600485",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390809997696",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390810513289",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390810559613",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390810651606",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390810808478",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390810952010",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3908118050444",
+    "report_count": 1,
+    "category": "telemarketing"
   },
   {
     "number": "+3908118555480",
@@ -174445,14 +175880,29 @@
     "category": "scam"
   },
   {
+    "number": "+3908118933227",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3908118933315",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3908118933425",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+3908118933477",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3908118933547",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3908118933764",
@@ -174472,7 +175922,12 @@
   {
     "number": "+3908119676339",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3908119676377",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3908119757096",
@@ -174500,6 +175955,11 @@
     "category": "scam"
   },
   {
+    "number": "+3908231040277",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3908231882916",
     "report_count": 1,
     "category": "scam"
@@ -174510,9 +175970,14 @@
     "category": "scam"
   },
   {
+    "number": "+3908311240217",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3908311787987",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+3908351844980",
@@ -174540,9 +176005,24 @@
     "category": "telemarketing"
   },
   {
+    "number": "+3908651760440",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3908711760219",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3908711760232",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3908741895000",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3908741912567",
@@ -174557,7 +176037,7 @@
   {
     "number": "+3908902843930",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+390892843688",
@@ -174565,19 +176045,64 @@
     "category": "spam"
   },
   {
+    "number": "+390908750261",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+390912575387",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390912576683",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390915390237",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390915390276",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390918035535",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390918775231",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390919860",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390919860800",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390921642421",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3909221410223",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+390922913695",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390924514292",
@@ -174590,19 +176115,39 @@
     "category": "telemarketing"
   },
   {
+    "number": "+3909341680289",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390957304777",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390958890214",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+390958890287",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+3909611750269",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+390961764364",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+3909651960914",
+    "report_count": 1,
+    "category": "telemarketing"
   },
   {
     "number": "+3909651963472",
@@ -174615,6 +176160,11 @@
     "category": "scam"
   },
   {
+    "number": "+3909711420465",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3909711783266",
     "report_count": 1,
     "category": "telemarketing"
@@ -174625,14 +176175,29 @@
     "category": "spam"
   },
   {
+    "number": "+39097158050",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3909841999802",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+390994533449",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+390996527958",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3910052500",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+39213661262924",
@@ -174642,12 +176207,17 @@
   {
     "number": "+392243687283",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+3922946000575",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3922962712458",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+392349066511228",
@@ -174685,19 +176255,49 @@
     "category": "other"
   },
   {
+    "number": "+393202751172",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393203696722",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393208785979",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393240040490",
     "report_count": 2,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393242122158",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393242125401",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393245819072",
     "report_count": 4,
     "category": "spam"
+  },
+  {
+    "number": "+393247903274",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3932484885368",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393271185541",
@@ -174712,7 +176312,7 @@
   {
     "number": "+393271403551",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393272747164",
@@ -174730,6 +176330,16 @@
     "category": "spam"
   },
   {
+    "number": "+393274885325",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393275448357",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393276154655",
     "report_count": 1,
     "category": "spam"
@@ -174743,6 +176353,26 @@
     "number": "+393280484975",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393280936138",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393281585850",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393282091253",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+393282979507",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393285644901",
@@ -174787,7 +176417,7 @@
   {
     "number": "+393296976407",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393299366520",
@@ -174810,6 +176440,11 @@
     "category": "spam"
   },
   {
+    "number": "+393315049216",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393317256563",
     "report_count": 1,
     "category": "spam"
@@ -174825,7 +176460,32 @@
     "category": "other"
   },
   {
+    "number": "+393331015973",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393331185953",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393332485319",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393332811450",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393332836518",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393333594173",
     "report_count": 1,
     "category": "other"
   },
@@ -174850,6 +176510,21 @@
     "category": "spam"
   },
   {
+    "number": "+393336528915",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393336645797",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393337010875",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393338286453",
     "report_count": 1,
     "category": "spam"
@@ -174870,6 +176545,16 @@
     "category": "spam"
   },
   {
+    "number": "+393343860534",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393346422004",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39335346334",
     "report_count": 1,
     "category": "scam"
@@ -174880,9 +176565,19 @@
     "category": "spam"
   },
   {
+    "number": "+393356331611",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393356362848",
     "report_count": 1,
-    "category": "telemarketing"
+    "category": "other"
+  },
+  {
+    "number": "+393356814073",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393356879722",
@@ -174892,12 +176587,17 @@
   {
     "number": "+393359677160",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+3933644679307",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393365107894",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393373046331",
@@ -174920,6 +176620,26 @@
     "category": "spam"
   },
   {
+    "number": "+393382633704",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393382644170",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393383339242",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393384670012",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393387385738",
     "report_count": 1,
     "category": "scam"
@@ -174935,6 +176655,26 @@
     "category": "scam"
   },
   {
+    "number": "+393387609157",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39338845948",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3933895075130",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393391223835",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39339221637",
     "report_count": 1,
     "category": "other"
@@ -174945,9 +176685,24 @@
     "category": "scam"
   },
   {
+    "number": "+393392633348",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393393752754",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393397367619",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393397520886",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393398104265",
@@ -174957,7 +176712,12 @@
   {
     "number": "+393399957376",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393400746657",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393402627686",
@@ -174975,14 +176735,24 @@
     "category": "spam"
   },
   {
+    "number": "+393406451476",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393409156991",
     "report_count": 1,
     "category": "telemarketing"
   },
   {
+    "number": "+393409882008",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393420562375",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393421923762",
@@ -174990,9 +176760,29 @@
     "category": "scam"
   },
   {
+    "number": "+393423815663",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393424072228",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393428402470",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393429926139",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393440807665",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393444201253",
@@ -175000,14 +176790,44 @@
     "category": "scam"
   },
   {
+    "number": "+393444622746",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393446815598",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393446968781",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393447493309",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393448584871",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393451769031",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393453970960",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393454471888",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393457690423",
@@ -175020,9 +176840,19 @@
     "category": "other"
   },
   {
+    "number": "+393460029944",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393461457564",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393463004525",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393464446616",
@@ -175032,7 +176862,7 @@
   {
     "number": "+393464773713",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393466329244",
@@ -175050,9 +176880,19 @@
     "category": "spam"
   },
   {
+    "number": "+393473338840",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393475218400",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393475556555",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393475979311",
@@ -175072,7 +176912,7 @@
   {
     "number": "+393477276842",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393478423710",
@@ -175080,12 +176920,37 @@
     "category": "spam"
   },
   {
+    "number": "+39348151836573",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393481796465",
     "report_count": 1,
     "category": "scam"
   },
   {
+    "number": "+393485847173",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3934858506143",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393485852489",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393488947722",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393488967994",
     "report_count": 1,
     "category": "other"
   },
@@ -175095,9 +176960,19 @@
     "category": "telemarketing"
   },
   {
+    "number": "+393491837810",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393492196841",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393492519417",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393497796431",
@@ -175110,14 +176985,49 @@
     "category": "scam"
   },
   {
+    "number": "+393498074744",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393500108018",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393500306904",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393500394808",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393500493275",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+393500598693",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393500675880",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393500679680",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393500914364",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393500959123",
@@ -175125,7 +177035,17 @@
     "category": "spam"
   },
   {
+    "number": "+393500989921",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393501017644",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393501046087",
     "report_count": 1,
     "category": "other"
   },
@@ -175145,12 +177065,37 @@
     "category": "telemarketing"
   },
   {
+    "number": "+393501976936",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393505283466",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393505785998",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393505874155",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393505874674",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393505970921",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508016039",
     "report_count": 1,
     "category": "other"
   },
@@ -175160,9 +177105,24 @@
     "category": "scam"
   },
   {
+    "number": "+393508085302",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393508100031",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393508125597",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508191942",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393508219995",
@@ -175172,12 +177132,32 @@
   {
     "number": "+393508389052",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393508435118",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393508443386",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393508518091",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508543569",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508578937",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393508618711",
@@ -175210,9 +177190,39 @@
     "category": "spam"
   },
   {
+    "number": "+393508820480",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508904025",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508960075",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393508986333",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509002763",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509007387",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393509016496",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393509036448",
@@ -175222,12 +177232,42 @@
   {
     "number": "+393509039533",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393509068014",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509092918",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509133165",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393509138753",
     "report_count": 2,
     "category": "spam"
+  },
+  {
+    "number": "+393509141030",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509145104",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509159558",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393509238589",
@@ -175240,7 +177280,17 @@
     "category": "scam"
   },
   {
+    "number": "+393509298287",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393509298686",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509312980",
     "report_count": 1,
     "category": "other"
   },
@@ -175250,6 +177300,11 @@
     "category": "spam"
   },
   {
+    "number": "+393509384995",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+393509392135",
     "report_count": 1,
     "category": "scam"
@@ -175257,7 +177312,27 @@
   {
     "number": "+393509429498",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393509458254",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509460893",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509498792",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509499102",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393509552577",
@@ -175265,9 +177340,59 @@
     "category": "scam"
   },
   {
+    "number": "+393509561442",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509590548",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509591757",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393509594232",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393509599390",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509637292",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509643143",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509652013",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509653913",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393509655561",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393509664264",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393509722932",
@@ -175282,12 +177407,17 @@
   {
     "number": "+393509741341",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393509792108",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393509813225",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393509814875",
@@ -175302,7 +177432,7 @@
   {
     "number": "+393509891762",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393509957703",
@@ -175320,9 +177450,19 @@
     "category": "telemarketing"
   },
   {
+    "number": "+393510141575",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
     "number": "+393510333831",
     "report_count": 1,
     "category": "telemarketing"
+  },
+  {
+    "number": "+393510394154",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393510413346",
@@ -175330,9 +177470,14 @@
     "category": "spam"
   },
   {
+    "number": "+393510495446",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393510508990",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393510549480",
@@ -175360,9 +177505,24 @@
     "category": "scam"
   },
   {
+    "number": "+393510673375",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393510678710",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393510696568",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393510838193",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393510850851",
@@ -175380,14 +177540,29 @@
     "category": "scam"
   },
   {
+    "number": "+393511006183",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393511017150",
     "report_count": 1,
     "category": "scam"
   },
   {
+    "number": "+393511049985",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393511080660",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393511143150",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393511144398",
@@ -175402,7 +177577,17 @@
   {
     "number": "+393511282904",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393511368290",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393511545751",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393511614435",
@@ -175435,9 +177620,24 @@
     "category": "spam"
   },
   {
+    "number": "+393511930205",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393511932211",
     "report_count": 1,
     "category": "telemarketing"
+  },
+  {
+    "number": "+393511936726",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393512006580",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393512230132",
@@ -175450,14 +177650,24 @@
     "category": "scam"
   },
   {
+    "number": "+393512261230",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393512288432",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393512355925",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393512391013",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393512464307",
@@ -175472,7 +177682,12 @@
   {
     "number": "+393512498678",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393512513038",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393512532040",
@@ -175505,9 +177720,19 @@
     "category": "spam"
   },
   {
+    "number": "+39351270304",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393512757863",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393512759915",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393512775021",
@@ -175518,6 +177743,11 @@
     "number": "+393512837652",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393513001171",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393513164440",
@@ -175540,6 +177770,11 @@
     "category": "other"
   },
   {
+    "number": "+393513564273",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
     "number": "+393513775570",
     "report_count": 1,
     "category": "other"
@@ -175557,7 +177792,7 @@
   {
     "number": "+393513877389",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393514036943",
@@ -175565,9 +177800,19 @@
     "category": "spam"
   },
   {
+    "number": "+393514043472",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393514127563",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393514166384",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393514263298",
@@ -175578,6 +177823,11 @@
     "number": "+393514275996",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393514288844",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393514337964",
@@ -175595,6 +177845,16 @@
     "category": "scam"
   },
   {
+    "number": "+393514659098",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393514733934",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393514782619",
     "report_count": 1,
     "category": "scam"
@@ -175610,9 +177870,14 @@
     "category": "scam"
   },
   {
+    "number": "+393515398894",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393515407865",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393516047553",
@@ -175640,6 +177905,11 @@
     "category": "other"
   },
   {
+    "number": "+393517149203",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393517691431",
     "report_count": 1,
     "category": "scam"
@@ -175651,8 +177921,8 @@
   },
   {
     "number": "+393517972933",
-    "report_count": 1,
-    "category": "scam"
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+393518032767",
@@ -175665,9 +177935,19 @@
     "category": "other"
   },
   {
+    "number": "+3935185309030",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393518703471",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393518709364",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39351966732205",
@@ -175677,7 +177957,12 @@
   {
     "number": "+393519965461",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393520003394",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393520025108",
@@ -175687,7 +177972,12 @@
   {
     "number": "+393520043023",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393520072206",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393520179333",
@@ -175700,9 +177990,19 @@
     "category": "other"
   },
   {
+    "number": "+393520196089",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393520261884",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393520267949",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393520411874",
@@ -175730,9 +178030,14 @@
     "category": "scam"
   },
   {
+    "number": "+393520640617",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393520679696",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393520688505",
@@ -175777,7 +178082,22 @@
   {
     "number": "+393520835999",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393520898688",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393520924201",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393520944564",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393520979722",
@@ -175785,9 +178105,29 @@
     "category": "other"
   },
   {
+    "number": "+393522064183",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393522087746",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393522104384",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522108071",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522144855",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393522149454",
@@ -175802,7 +178142,37 @@
   {
     "number": "+393522179149",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393522186012",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522191548",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522212034",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522240384",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522241864",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522251077",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393522265030",
@@ -175810,7 +178180,47 @@
     "category": "scam"
   },
   {
+    "number": "+393522291656",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393522332390",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393522368306",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522402348",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522413791",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522414742",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522499969",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522502654",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522525241",
     "report_count": 1,
     "category": "other"
   },
@@ -175820,19 +178230,54 @@
     "category": "spam"
   },
   {
+    "number": "+3935226476695",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393522654994",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393522729693",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393522742706",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393522756234",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393522762640",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522817417",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522854883",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522857335",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393522875327",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393522900368",
@@ -175845,6 +178290,11 @@
     "category": "scam"
   },
   {
+    "number": "+393522926838",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393522969340",
     "report_count": 1,
     "category": "scam"
@@ -175852,12 +178302,32 @@
   {
     "number": "+39352567221",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393532141427",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393532158669",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393532177926",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393532197162",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393533107442",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393533128833",
@@ -175870,12 +178340,37 @@
     "category": "scam"
   },
   {
+    "number": "+393533512311",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534010129",
     "report_count": 1,
     "category": "spam"
   },
   {
     "number": "+393534011981",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534017221",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534024876",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534027774",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534043521",
     "report_count": 1,
     "category": "other"
   },
@@ -175892,12 +178387,22 @@
   {
     "number": "+393534068212",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393534075308",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393534081626",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534084236",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393534085905",
@@ -175920,6 +178425,36 @@
     "category": "spam"
   },
   {
+    "number": "+393534093779",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534142260",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534145922",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534153156",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534158130",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534159910",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534168665",
     "report_count": 1,
     "category": "scam"
@@ -175935,9 +178470,29 @@
     "category": "scam"
   },
   {
+    "number": "+393534212810",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534217724",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534247516",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393534248737",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534252860",
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+393534253791",
@@ -175955,6 +178510,11 @@
     "category": "scam"
   },
   {
+    "number": "+393534272490",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534277679",
     "report_count": 1,
     "category": "scam"
@@ -175962,12 +178522,52 @@
   {
     "number": "+393534282538",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393534285347",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534291027",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393534296210",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393534305415",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534309214",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534334750",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534338179",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534344215",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534356965",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393534413831",
@@ -175975,14 +178575,39 @@
     "category": "spam"
   },
   {
+    "number": "+393534433919",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534505264",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534526546",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+393534908438",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534923672",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
     "number": "+393534928186",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393534931454",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393534934270",
@@ -176000,9 +178625,29 @@
     "category": "scam"
   },
   {
+    "number": "+393534968961",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534985267",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393534985949",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534989056",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393534989750",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393534990724",
@@ -176010,9 +178655,14 @@
     "category": "other"
   },
   {
-    "number": "+393534994668",
+    "number": "+393534994665",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393534994668",
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+393534995679",
@@ -176025,9 +178675,24 @@
     "category": "spam"
   },
   {
+    "number": "+393534998070",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393534998697",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+3935791002783",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3935791013072",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3935794480258",
@@ -176037,15 +178702,30 @@
   {
     "number": "+3935796962567",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+39359677160",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393666006001",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393667586452",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393669953333",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393701682192",
     "report_count": 1,
     "category": "other"
   },
@@ -176055,6 +178735,21 @@
     "category": "spam"
   },
   {
+    "number": "+393740122375",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393751150962",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393757347810",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393757856828",
     "report_count": 1,
     "category": "other"
@@ -176062,7 +178757,12 @@
   {
     "number": "+393760190797",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393760190822",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393760243915",
@@ -176072,7 +178772,47 @@
   {
     "number": "+393760243985",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393760244077",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760244083",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
+    "number": "+393760244162",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760260818",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760261017",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760261038",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760262152",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393760716808",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393760758929",
@@ -176100,6 +178840,26 @@
     "category": "spam"
   },
   {
+    "number": "+393762533029",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393762826273",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393762826491",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393762871784",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393762887377",
     "report_count": 1,
     "category": "scam"
@@ -176108,6 +178868,21 @@
     "number": "+393762895598",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393762895756",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393770870581",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393770910670",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393770977786",
@@ -176125,6 +178900,11 @@
     "category": "scam"
   },
   {
+    "number": "+393773009294",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773027758",
     "report_count": 1,
     "category": "scam"
@@ -176140,14 +178920,44 @@
     "category": "scam"
   },
   {
+    "number": "+393773052773",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773060366",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+393773069777",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773087779",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773129581",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393773132417",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773141387",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393773178209",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773178777",
@@ -176165,9 +178975,24 @@
     "category": "scam"
   },
   {
+    "number": "+393773203837",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393773211261",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773224817",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393773230724",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773239404",
@@ -176192,7 +179017,7 @@
   {
     "number": "+393773289216",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393773292407",
@@ -176207,7 +179032,12 @@
   {
     "number": "+393773303816",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393773319047",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773319292",
@@ -176220,9 +179050,19 @@
     "category": "scam"
   },
   {
+    "number": "+39377334927",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773358109",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393773358480",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773359802",
@@ -176237,7 +179077,12 @@
   {
     "number": "+393773360791",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393773363870",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773364026",
@@ -176248,6 +179093,11 @@
     "number": "+393773377818",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393773393165",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773407862",
@@ -176261,18 +179111,23 @@
   },
   {
     "number": "+393773417689",
-    "report_count": 1,
-    "category": "scam"
+    "report_count": 3,
+    "category": "other"
   },
   {
     "number": "+393773421266",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393773423491",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393773429402",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773429965",
@@ -176282,7 +179137,42 @@
   {
     "number": "+393773431788",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393773432643",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773438219",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773449487",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773458320",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773466394",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773498893",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773503368",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773523928",
@@ -176292,7 +179182,7 @@
   {
     "number": "+393773528234",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393773543873",
@@ -176300,9 +179190,29 @@
     "category": "spam"
   },
   {
+    "number": "+393773548408",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773550529",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773557143",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393773558747",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773600423",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773600484",
@@ -176310,9 +179220,19 @@
     "category": "scam"
   },
   {
+    "number": "+393773604763",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773608264",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393773609594",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773621755",
@@ -176320,9 +179240,19 @@
     "category": "scam"
   },
   {
+    "number": "+393773636231",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773643216",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393773652396",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393773792517",
@@ -176345,6 +179275,26 @@
     "category": "spam"
   },
   {
+    "number": "+393773837985",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773852630",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773902518",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393773925540",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393773925753",
     "report_count": 1,
     "category": "scam"
@@ -176352,7 +179302,7 @@
   {
     "number": "+393773937019",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393773948723",
@@ -176370,9 +179320,19 @@
     "category": "scam"
   },
   {
+    "number": "+393775769986",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393775774516",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393775776849",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393775780911",
@@ -176397,17 +179357,42 @@
   {
     "number": "+393775922886",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393775936793",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393775949546",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393775966724",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393775981511",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+3937760244031",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778101209",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393778123869",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393778221658",
@@ -176415,19 +179400,49 @@
     "category": "spam"
   },
   {
+    "number": "+393778247691",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393778247737",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+393778299253",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393778356911",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778418599",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778495442",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
+    "number": "+393778505797",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778538442",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393778543804",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393778544884",
@@ -176440,6 +179455,11 @@
     "category": "scam"
   },
   {
+    "number": "+393778546126",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393778546673",
     "report_count": 1,
     "category": "scam"
@@ -176447,7 +179467,12 @@
   {
     "number": "+393778663156",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393778801145",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393778830905",
@@ -176455,9 +179480,34 @@
     "category": "scam"
   },
   {
+    "number": "+393778833771",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+393778838565",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778844053",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393778862806",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393778873527",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393780065243",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393780390711",
@@ -176465,9 +179515,94 @@
     "category": "scam"
   },
   {
+    "number": "+393780519943",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393780541503",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393780541660",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393780544699",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393780568511",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393780578598",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393783107682",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393783109514",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393783111516",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784001928",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784006824",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784067747",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784076502",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784083578",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784083586",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393784092648",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393784108646",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393784116293",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393784120990",
@@ -176498,6 +179633,11 @@
     "number": "+393784148586",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393784159547",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393784333548",
@@ -176545,6 +179685,46 @@
     "category": "scam"
   },
   {
+    "number": "+393791032224",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393791346453",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393791361424",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393791700744",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393792153454",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393792176826",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393792204608",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393792309895",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393792523241",
     "report_count": 1,
     "category": "scam"
@@ -176557,7 +179737,12 @@
   {
     "number": "+393792936686",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393793001731",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393793083050",
@@ -176565,14 +179750,44 @@
     "category": "spam"
   },
   {
+    "number": "+393793091993",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393793094951",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+393793114079",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393793189229",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393793231339",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393793235848",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393793244282",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393793263705",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393793267995",
@@ -176582,12 +179797,17 @@
   {
     "number": "+393793290505",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+393793352035",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393793483834",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+393793596239",
@@ -176647,10 +179867,30 @@
   {
     "number": "+3937981841",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+393800207973",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393801466124",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393801733754",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393806345833",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393886450568",
     "report_count": 1,
     "category": "other"
   },
@@ -176665,9 +179905,29 @@
     "category": "spam"
   },
   {
+    "number": "+393891124373",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393894304086",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393895347103",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393895857481",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393899549723",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39390102385437",
@@ -176680,9 +179940,54 @@
     "category": "scam"
   },
   {
+    "number": "+393901311440221",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39390289038709",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39390593367074",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39390691387224",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393909841751971",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393913552261",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393918767043",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+393919302978",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393920475796",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393924433827",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393924734460",
@@ -176695,7 +180000,17 @@
     "category": "scam"
   },
   {
+    "number": "+393925020330",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393926866967",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393927428929",
     "report_count": 1,
     "category": "other"
   },
@@ -176705,9 +180020,29 @@
     "category": "scam"
   },
   {
+    "number": "+393933029710",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39393312322650",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393933641262",
+    "report_count": 1,
+    "category": "telemarketing"
+  },
+  {
     "number": "+39393375231326",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+393933945036",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+393934515872",
@@ -176720,12 +180055,37 @@
     "category": "scam"
   },
   {
+    "number": "+393934949380",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393935089030",
     "report_count": 1,
     "category": "spam"
   },
   {
+    "number": "+39393508919381",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39393519776413",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39393520869913",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39393522485776",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393935270843",
     "report_count": 1,
     "category": "other"
   },
@@ -176736,6 +180096,26 @@
   },
   {
     "number": "+39393534995836",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393936425125",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393937227934",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+393937424181",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39393760176967",
     "report_count": 1,
     "category": "other"
   },
@@ -176755,6 +180135,11 @@
     "category": "scam"
   },
   {
+    "number": "+39393793271362",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+393989344819",
     "report_count": 2,
     "category": "spam"
@@ -176765,6 +180150,11 @@
     "category": "spam"
   },
   {
+    "number": "+394321120281",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+39436566172825",
     "report_count": 1,
     "category": "spam"
@@ -176772,7 +180162,7 @@
   {
     "number": "+394390003106",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+39447462983049",
@@ -176785,9 +180175,49 @@
     "category": "spam"
   },
   {
+    "number": "+39491783026277",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+395524680672",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+39555181545335",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39555182155515",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+39555182297937",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39607936397",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39632197595",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+39643483914",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+396666666666666",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39672560707",
@@ -176802,7 +180232,12 @@
   {
     "number": "+3979501915264",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+39800652381",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+39800729016",
@@ -176830,6 +180265,11 @@
     "category": "scam"
   },
   {
+    "number": "+3989340204",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+3989342218",
     "report_count": 1,
     "category": "spam"
@@ -176846,8 +180286,8 @@
   },
   {
     "number": "+3989342256",
-    "report_count": 1,
-    "category": "scam"
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+3989342267",
@@ -176856,8 +180296,43 @@
   },
   {
     "number": "+3989342268",
+    "report_count": 3,
+    "category": "other"
+  },
+  {
+    "number": "+3989345705",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989345714",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989345724",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989345741",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989345747",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989347763",
     "report_count": 2,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3989347774",
+    "report_count": 4,
+    "category": "other"
   },
   {
     "number": "+3989347795",
@@ -176867,7 +180342,22 @@
   {
     "number": "+3989347796",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
+  },
+  {
+    "number": "+3989349027",
+    "report_count": 2,
+    "category": "other"
+  },
+  {
+    "number": "+3989349049",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+3989349068",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+3989349448",
@@ -176883,6 +180373,11 @@
     "number": "+40778280600",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+41415330750",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+41438162211",
@@ -176907,7 +180402,7 @@
   {
     "number": "+41762393525",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
   },
   {
     "number": "+41779239433",
@@ -176915,9 +180410,14 @@
     "category": "other"
   },
   {
+    "number": "+41779281488",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+41794860985",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+41799770471",
@@ -176987,7 +180487,12 @@
   {
     "number": "+436566141951",
     "report_count": 1,
-    "category": "scam"
+    "category": "other"
+  },
+  {
+    "number": "+436644141186",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+436755166479",
@@ -177002,7 +180507,7 @@
   {
     "number": "+436758713003",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+436776116502",
@@ -177033,6 +180538,11 @@
     "number": "+442079173000",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+442080681022",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+447042201900",
@@ -177070,7 +180580,22 @@
     "category": "scam"
   },
   {
+    "number": "+447786262738",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+447822104277",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+447877328225",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+447979613582",
     "report_count": 1,
     "category": "other"
   },
@@ -177142,7 +180667,7 @@
   {
     "number": "+456566163633",
     "report_count": 1,
-    "category": "spam"
+    "category": "other"
   },
   {
     "number": "+4571572426",
@@ -177228,6 +180753,11 @@
     "number": "+46721503488",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+4672177098",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+46723611775",
@@ -177363,6 +180893,16 @@
     "number": "+48233066488",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+48519178777",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+48601053586",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4915110010316",
@@ -183870,6 +187410,11 @@
     "category": "spam"
   },
   {
+    "number": "+4915214958969",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4915214991452",
     "report_count": 1,
     "category": "spam"
@@ -183893,6 +187438,11 @@
     "number": "+4915215045134",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+4915215360273",
+    "report_count": 1,
+    "category": "telemarketing"
   },
   {
     "number": "+4915215361385",
@@ -183998,6 +187548,11 @@
     "number": "+4915217825349",
     "report_count": 1,
     "category": "robocall"
+  },
+  {
+    "number": "+4915218039176",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4915218383239",
@@ -191760,6 +195315,11 @@
     "category": "spam"
   },
   {
+    "number": "+4915568498179",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4915568502959",
     "report_count": 1,
     "category": "spam"
@@ -192425,6 +195985,11 @@
     "category": "spam"
   },
   {
+    "number": "+4915734663259",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4915735870079",
     "report_count": 1,
     "category": "other"
@@ -192598,6 +196163,11 @@
     "number": "+4915751005715",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+4915751408664",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4915751569113",
@@ -196305,6 +199875,11 @@
     "category": "spam"
   },
   {
+    "number": "+491708762822",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+491708810548",
     "report_count": 1,
     "category": "spam"
@@ -196508,6 +200083,11 @@
     "number": "+491716569671",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+491716962110",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+491717437125",
@@ -203955,6 +207535,11 @@
     "category": "spam"
   },
   {
+    "number": "+491753225786",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+491753427692",
     "report_count": 1,
     "category": "spam"
@@ -204890,6 +208475,11 @@
     "category": "spam"
   },
   {
+    "number": "+4917625772775",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4917625824268",
     "report_count": 1,
     "category": "spam"
@@ -204983,6 +208573,11 @@
     "number": "+4917627729847",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+4917627758423",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4917627820452",
@@ -206305,6 +209900,11 @@
     "category": "spam"
   },
   {
+    "number": "+4917643853407",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4917644502193",
     "report_count": 1,
     "category": "spam"
@@ -206628,6 +210228,11 @@
     "number": "+4917645348315",
     "report_count": 1,
     "category": "spam"
+  },
+  {
+    "number": "+4917646054177",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+4917648092732",
@@ -208780,6 +212385,11 @@
     "category": "spam"
   },
   {
+    "number": "+4917674872464",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4917674897476",
     "report_count": 1,
     "category": "spam"
@@ -209205,6 +212815,11 @@
     "category": "spam"
   },
   {
+    "number": "+4917744019133",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+491774602647",
     "report_count": 1,
     "category": "scam"
@@ -209503,6 +213118,11 @@
     "number": "+491791313164",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+491791408972",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+491791500348",
@@ -213940,6 +217560,11 @@
     "category": "scam"
   },
   {
+    "number": "+495215440",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+4952215289981",
     "report_count": 1,
     "category": "scam"
@@ -216070,6 +219695,11 @@
     "category": "scam"
   },
   {
+    "number": "+525632639579",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+5351856289",
     "report_count": 1,
     "category": "scam"
@@ -216078,6 +219708,16 @@
     "number": "+5354998850",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+541161323406",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+555181545335",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+56411972950",
@@ -216490,6 +220130,11 @@
     "category": "scam"
   },
   {
+    "number": "+584142948335",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
     "number": "+59133638700",
     "report_count": 1,
     "category": "scam"
@@ -216633,6 +220278,16 @@
     "number": "+639175059700",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+639347327636",
+    "report_count": 1,
+    "category": "other"
+  },
+  {
+    "number": "+639954255460",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+6746660850",
@@ -216858,6 +220513,11 @@
     "number": "+79407833973",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+84338999365",
+    "report_count": 1,
+    "category": "other"
   },
   {
     "number": "+85568670700",
@@ -217668,6 +221328,11 @@
     "number": "+9647726211581",
     "report_count": 1,
     "category": "scam"
+  },
+  {
+    "number": "+9668002477771",
+    "report_count": 2,
+    "category": "other"
   },
   {
     "number": "+97222218002",
