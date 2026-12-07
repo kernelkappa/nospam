@@ -1,0 +1,1 @@
+{"id": "d3e4b539-084b-4965-981d-1bf48cbd179b", "platform": "ios", "context": "BGTaskManager.handleRefresh", "message": "Error Domain=com.apple.CallKit.error.calldirectorymanager Code=6 \"(null)\"", "app_version": "2.0.0", "os_version": "Version 27.2.1 (Build 24B156)", "reported_at": "2026-12-06T19:16:57.910018+00:00", "level": "info"}
